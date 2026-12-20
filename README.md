@@ -1,10 +1,10 @@
-# ADM-2026 — Khai phá dữ liệu nâng cao (4 Lab Spark local)
+# ADM-2026-B26CHKH002 — Khai phá dữ liệu nâng cao (4 Lab Spark local)
 
 Repository xuyên suốt 4 Lab của học phần Khai phá dữ liệu nâng cao 2026: dự báo nhu cầu thuê xe đạp theo giờ (Bike Sharing) bằng Apache Spark chạy **local**, không cloud.
 
 | Lab | Nội dung | Tag | Báo cáo |
 |---|---|---|---|
-| Lab 01 | Thiết lập Spark local, smoke test, khảo sát dữ liệu | `lab01` | `reports/lab1/ADM_<MaHV>_Lab01.pdf` |
+| Lab 01 | Thiết lập Spark local, smoke test, khảo sát dữ liệu | `lab01` | `reports/lab1/ADM_B26CHKH002_Lab01.pdf` |
 | Lab 02–04 | Bronze/streaming → Silver → ML/ANN | `lab02`… | (sẽ cập nhật) |
 
 ## Môi trường đã kiểm chứng
@@ -29,7 +29,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe scripts\lab1_e1_parallel.py    # E1 -> reports/lab1/lab1_e1_parallel.json + figures/
 .\.venv\Scripts\python.exe scripts\lab1_e2_query.py       # E2 -> reports/lab1/lab1_e2_query.{json,csv} + figures/
 .\.venv\Scripts\python.exe scripts\lab1_pipeline_diagram.py
-.\build_report.ps1 -MaHV <MaHV>                            # HTML -> PDF bằng Edge headless
+.\build_report.ps1 -MaHV B26CHKH002                          # HTML -> PDF bằng Edge headless
 ```
 
 ## Dữ liệu
@@ -43,7 +43,7 @@ Phương án A — **dữ liệu synthetic** `data/raw/hour.csv` (17.544 × 17),
 | Smoke test | local[2], 10.000 dòng, 2 partition, 5 nhóm × 2.000 | `reports/lab1/lab1_environment.json` |
 | Thay đổi cá nhân | 10 nhóm × 1.000 (sau đó khôi phục mặc định) | `lab1_environment_10groups.json`, `evidence/change_5_to_10.diff` |
 | Khảo sát | 17.544 dòng × 17 cột, 0 null, 0 dòng vi phạm `cnt = casual + registered` | `lab1_explore.json`, `evidence/lab1_explore.log` |
-| E1 | median local[1] 2,89 s vs local[2] 1,72 s → 1,68× | `lab1_e1_parallel.json`, `figures/e1_local1_vs_local2.png` |
+| E1 | median local[1] 1,70 s vs local[2] 0,93 s → 1,81× | `lab1_e1_parallel.json`, `figures/e1_local1_vs_local2.png` |
 | E2 | Avg `cnt` theo giờ × workingday; 48/48 nhóm khớp kiểm chứng Python độc lập | `lab1_e2_query.{json,csv}`, `figures/e2_avg_cnt_by_hour.png` |
 
 ## Hạn chế
