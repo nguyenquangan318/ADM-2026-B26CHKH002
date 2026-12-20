@@ -1,0 +1,53 @@
+{
+  "workload": "range(30,000,000) -> withColumn x2 -> groupBy(100 keys).agg -> collect",
+  "runs_per_config": 5,
+  "machine": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "logical_cpus": 20,
+    "physical_cores": 14,
+    "ram_gb": 15.7
+  },
+  "results": [
+    {
+      "master": "local[1]",
+      "startup_sec": 8.868702700012363,
+      "runs_sec": [
+        3.021759600029327,
+        2.991703200037591,
+        2.8712369999848306,
+        2.8240626000333577,
+        2.8881583999609575
+      ],
+      "median_sec": 2.8881583999609575,
+      "min_sec": 2.8240626000333577,
+      "max_sec": 3.021759600029327,
+      "input_partitions": 2,
+      "shuffle_partitions": 4,
+      "default_parallelism": 2,
+      "cpu_percent_mean": 140.25068493150684,
+      "cpu_percent_max": 346.4,
+      "rss_mb_max": 489.1015625
+    },
+    {
+      "master": "local[2]",
+      "startup_sec": 9.256727800006047,
+      "runs_sec": [
+        2.0422705000964925,
+        1.7480342000490054,
+        1.7226143999723718,
+        1.595078599988483,
+        1.6268861999269575
+      ],
+      "median_sec": 1.7226143999723718,
+      "min_sec": 1.595078599988483,
+      "max_sec": 2.0422705000964925,
+      "input_partitions": 2,
+      "shuffle_partitions": 4,
+      "default_parallelism": 2,
+      "cpu_percent_mean": 232.075,
+      "cpu_percent_max": 561.9,
+      "rss_mb_max": 496.703125
+    }
+  ],
+  "speedup_local2_vs_local1": 1.6766134080890531
+}

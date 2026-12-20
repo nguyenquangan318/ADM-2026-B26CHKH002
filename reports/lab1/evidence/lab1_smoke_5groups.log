@@ -1,0 +1,46 @@
+﻿.\.venv\Scripts\python.exe : Setting default log level to "WARN".
+At line:1 char:688
++ ... 0=Get-Date; .\.venv\Scripts\python.exe scripts\lab1_smoke.py *>&1 | T ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+[Stage 0:=============================>                             (1 + 1) / 2]
+
+{
+  "spark_version": "3.5.10",
+  "python": "3.11.9",
+  "master": "local[2]",
+  "rows": 10000,
+  "partitions": 2,
+  "groups": [
+    [
+      0,
+      2000
+    ],
+    [
+      1,
+      2000
+    ],
+    [
+      2,
+      2000
+    ],
+    [
+      3,
+      2000
+    ],
+    [
+      4,
+      2000
+    ]
+  ]
+}
+SUCCESS: The process with PID 23680 (child process of PID 21444) has been terminated.
+SUCCESS: The process with PID 21444 (child process of PID 22412) has been terminated.
+SUCCESS: The process with PID 22412 (child process of PID 24580) has been terminated.
+                                                                                

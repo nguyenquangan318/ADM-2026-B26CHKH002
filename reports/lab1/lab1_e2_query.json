@@ -1,0 +1,388 @@
+{
+  "question": "avg cnt theo gio, ngay lam viec vs ngay nghi",
+  "query": "filter(weathersit<=3).groupBy(workingday,hr).agg(avg,count,sum).orderBy(workingday,hr)",
+  "rows": [
+    {
+      "workingday": 0,
+      "hr": 0,
+      "avg_cnt": 72.2453,
+      "n_hours": 212,
+      "sum_cnt": 15316
+    },
+    {
+      "workingday": 0,
+      "hr": 1,
+      "avg_cnt": 69.9906,
+      "n_hours": 212,
+      "sum_cnt": 14838
+    },
+    {
+      "workingday": 0,
+      "hr": 2,
+      "avg_cnt": 78.8585,
+      "n_hours": 212,
+      "sum_cnt": 16718
+    },
+    {
+      "workingday": 0,
+      "hr": 3,
+      "avg_cnt": 73.4009,
+      "n_hours": 212,
+      "sum_cnt": 15561
+    },
+    {
+      "workingday": 0,
+      "hr": 4,
+      "avg_cnt": 68.5094,
+      "n_hours": 212,
+      "sum_cnt": 14524
+    },
+    {
+      "workingday": 0,
+      "hr": 5,
+      "avg_cnt": 75.3255,
+      "n_hours": 212,
+      "sum_cnt": 15969
+    },
+    {
+      "workingday": 0,
+      "hr": 6,
+      "avg_cnt": 72.2123,
+      "n_hours": 212,
+      "sum_cnt": 15309
+    },
+    {
+      "workingday": 0,
+      "hr": 7,
+      "avg_cnt": 162.5943,
+      "n_hours": 212,
+      "sum_cnt": 34470
+    },
+    {
+      "workingday": 0,
+      "hr": 8,
+      "avg_cnt": 162.3349,
+      "n_hours": 212,
+      "sum_cnt": 34415
+    },
+    {
+      "workingday": 0,
+      "hr": 9,
+      "avg_cnt": 162.5,
+      "n_hours": 212,
+      "sum_cnt": 34450
+    },
+    {
+      "workingday": 0,
+      "hr": 10,
+      "avg_cnt": 233.8302,
+      "n_hours": 212,
+      "sum_cnt": 49572
+    },
+    {
+      "workingday": 0,
+      "hr": 11,
+      "avg_cnt": 231.8302,
+      "n_hours": 212,
+      "sum_cnt": 49148
+    },
+    {
+      "workingday": 0,
+      "hr": 12,
+      "avg_cnt": 234.7075,
+      "n_hours": 212,
+      "sum_cnt": 49758
+    },
+    {
+      "workingday": 0,
+      "hr": 13,
+      "avg_cnt": 228.6887,
+      "n_hours": 212,
+      "sum_cnt": 48482
+    },
+    {
+      "workingday": 0,
+      "hr": 14,
+      "avg_cnt": 232.4481,
+      "n_hours": 212,
+      "sum_cnt": 49279
+    },
+    {
+      "workingday": 0,
+      "hr": 15,
+      "avg_cnt": 230.6038,
+      "n_hours": 212,
+      "sum_cnt": 48888
+    },
+    {
+      "workingday": 0,
+      "hr": 16,
+      "avg_cnt": 233.3019,
+      "n_hours": 212,
+      "sum_cnt": 49460
+    },
+    {
+      "workingday": 0,
+      "hr": 17,
+      "avg_cnt": 232.2311,
+      "n_hours": 212,
+      "sum_cnt": 49233
+    },
+    {
+      "workingday": 0,
+      "hr": 18,
+      "avg_cnt": 163.7075,
+      "n_hours": 212,
+      "sum_cnt": 34706
+    },
+    {
+      "workingday": 0,
+      "hr": 19,
+      "avg_cnt": 163.3821,
+      "n_hours": 212,
+      "sum_cnt": 34637
+    },
+    {
+      "workingday": 0,
+      "hr": 20,
+      "avg_cnt": 161.3962,
+      "n_hours": 212,
+      "sum_cnt": 34216
+    },
+    {
+      "workingday": 0,
+      "hr": 21,
+      "avg_cnt": 72.7453,
+      "n_hours": 212,
+      "sum_cnt": 15422
+    },
+    {
+      "workingday": 0,
+      "hr": 22,
+      "avg_cnt": 73.5991,
+      "n_hours": 212,
+      "sum_cnt": 15603
+    },
+    {
+      "workingday": 0,
+      "hr": 23,
+      "avg_cnt": 72.6698,
+      "n_hours": 212,
+      "sum_cnt": 15406
+    },
+    {
+      "workingday": 1,
+      "hr": 0,
+      "avg_cnt": 74.1464,
+      "n_hours": 519,
+      "sum_cnt": 38482
+    },
+    {
+      "workingday": 1,
+      "hr": 1,
+      "avg_cnt": 72.4894,
+      "n_hours": 519,
+      "sum_cnt": 37622
+    },
+    {
+      "workingday": 1,
+      "hr": 2,
+      "avg_cnt": 73.4335,
+      "n_hours": 519,
+      "sum_cnt": 38112
+    },
+    {
+      "workingday": 1,
+      "hr": 3,
+      "avg_cnt": 71.8401,
+      "n_hours": 519,
+      "sum_cnt": 37285
+    },
+    {
+      "workingday": 1,
+      "hr": 4,
+      "avg_cnt": 73.9923,
+      "n_hours": 519,
+      "sum_cnt": 38402
+    },
+    {
+      "workingday": 1,
+      "hr": 5,
+      "avg_cnt": 70.9961,
+      "n_hours": 519,
+      "sum_cnt": 36847
+    },
+    {
+      "workingday": 1,
+      "hr": 6,
+      "avg_cnt": 73.6667,
+      "n_hours": 519,
+      "sum_cnt": 38233
+    },
+    {
+      "workingday": 1,
+      "hr": 7,
+      "avg_cnt": 257.9114,
+      "n_hours": 519,
+      "sum_cnt": 133856
+    },
+    {
+      "workingday": 1,
+      "hr": 8,
+      "avg_cnt": 256.8285,
+      "n_hours": 519,
+      "sum_cnt": 133294
+    },
+    {
+      "workingday": 1,
+      "hr": 9,
+      "avg_cnt": 163.4451,
+      "n_hours": 519,
+      "sum_cnt": 84828
+    },
+    {
+      "workingday": 1,
+      "hr": 10,
+      "avg_cnt": 162.6686,
+      "n_hours": 519,
+      "sum_cnt": 84425
+    },
+    {
+      "workingday": 1,
+      "hr": 11,
+      "avg_cnt": 160.2948,
+      "n_hours": 519,
+      "sum_cnt": 83193
+    },
+    {
+      "workingday": 1,
+      "hr": 12,
+      "avg_cnt": 161.738,
+      "n_hours": 519,
+      "sum_cnt": 83942
+    },
+    {
+      "workingday": 1,
+      "hr": 13,
+      "avg_cnt": 164.1869,
+      "n_hours": 519,
+      "sum_cnt": 85213
+    },
+    {
+      "workingday": 1,
+      "hr": 14,
+      "avg_cnt": 162.1599,
+      "n_hours": 519,
+      "sum_cnt": 84161
+    },
+    {
+      "workingday": 1,
+      "hr": 15,
+      "avg_cnt": 160.8478,
+      "n_hours": 519,
+      "sum_cnt": 83480
+    },
+    {
+      "workingday": 1,
+      "hr": 16,
+      "avg_cnt": 160.6243,
+      "n_hours": 519,
+      "sum_cnt": 83364
+    },
+    {
+      "workingday": 1,
+      "hr": 17,
+      "avg_cnt": 258.3931,
+      "n_hours": 519,
+      "sum_cnt": 134106
+    },
+    {
+      "workingday": 1,
+      "hr": 18,
+      "avg_cnt": 258.9846,
+      "n_hours": 519,
+      "sum_cnt": 134413
+    },
+    {
+      "workingday": 1,
+      "hr": 19,
+      "avg_cnt": 161.0886,
+      "n_hours": 519,
+      "sum_cnt": 83605
+    },
+    {
+      "workingday": 1,
+      "hr": 20,
+      "avg_cnt": 162.973,
+      "n_hours": 519,
+      "sum_cnt": 84583
+    },
+    {
+      "workingday": 1,
+      "hr": 21,
+      "avg_cnt": 72.1888,
+      "n_hours": 519,
+      "sum_cnt": 37466
+    },
+    {
+      "workingday": 1,
+      "hr": 22,
+      "avg_cnt": 74.5703,
+      "n_hours": 519,
+      "sum_cnt": 38702
+    },
+    {
+      "workingday": 1,
+      "hr": 23,
+      "avg_cnt": 72.104,
+      "n_hours": 519,
+      "sum_cnt": 37422
+    }
+  ],
+  "top3_workingday": [
+    {
+      "workingday": 1,
+      "hr": 18,
+      "avg_cnt": 258.9846,
+      "n_hours": 519,
+      "sum_cnt": 134413
+    },
+    {
+      "workingday": 1,
+      "hr": 17,
+      "avg_cnt": 258.3931,
+      "n_hours": 519,
+      "sum_cnt": 134106
+    },
+    {
+      "workingday": 1,
+      "hr": 7,
+      "avg_cnt": 257.9114,
+      "n_hours": 519,
+      "sum_cnt": 133856
+    }
+  ],
+  "verification": {
+    "method": "csv module (no Spark/pandas)",
+    "groups_checked": 48,
+    "mismatches": 0,
+    "hand_examples": [
+      {
+        "workingday": 1,
+        "hr": 8,
+        "sum_cnt": 133294,
+        "n_hours": 519,
+        "avg_by_hand": 256.82851637764935,
+        "spark_avg": 256.8285
+      },
+      {
+        "workingday": 0,
+        "hr": 13,
+        "sum_cnt": 48482,
+        "n_hours": 212,
+        "avg_by_hand": 228.68867924528303,
+        "spark_avg": 228.6887
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "data/raw/hour.csv (synthetic, generate_data.py seed=2026)",
+  "rows": 17544,
+  "columns": 17,
+  "schema": [
+    [
+      "instant",
+      "int"
+    ],
+    [
+      "dteday",
+      "date"
+    ],
+    [
+      "season",
+      "int"
+    ],
+    [
+      "yr",
+      "int"
+    ],
+    [
+      "mnth",
+      "int"
+    ],
+    [
+      "hr",
+      "int"
+    ],
+    [
+      "holiday",
+      "int"
+    ],
+    [
+      "weekday",
+      "int"
+    ],
+    [
+      "workingday",
+      "int"
+    ],
+    [
+      "weathersit",
+      "int"
+    ],
+    [
+      "temp",
+      "double"
+    ],
+    [
+      "atemp",
+      "double"
+    ],
+    [
+      "hum",
+      "double"
+    ],
+    [
+      "windspeed",
+      "double"
+    ],
+    [
+      "casual",
+      "int"
+    ],
+    [
+      "registered",
+      "int"
+    ],
+    [
+      "cnt",
+      "int"
+    ]
+  ],
+  "describe": {
+    "count": {
+      "temp": 17544.0,
+      "hum": 17544.0,
+      "windspeed": 17544.0,
+      "cnt": 17544.0
+    },
+    "mean": {
+      "temp": 0.49922735978112026,
+      "hum": 0.5994146602827182,
+      "windspeed": 0.2503816917464666,
+      "cnt": 143.09256725946193
+    },
+    "stddev": {
+      "temp": 0.22101029714281975,
+      "hum": 0.1482630248778747,
+      "windspeed": 0.0897172830909322,
+      "cnt": 77.161632662834
+    },
+    "min": {
+      "temp": 0.0192,
+      "hum": 0.0,
+      "windspeed": 0.0,
+      "cnt": 1.0
+    },
+    "max": {
+      "temp": 0.9951,
+      "hum": 1.0,
+      "windspeed": 0.5956,
+      "cnt": 388.0
+    }
+  },
+  "cnt_neq_casual_plus_registered": 0,
+  "date_range": [
+    "2011-01-01",
+    "2012-12-31"
+  ]
+}
